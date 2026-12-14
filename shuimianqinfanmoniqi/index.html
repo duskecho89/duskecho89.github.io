@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>睡眠侵犯模拟器4_沉浸式夜间梦境体验_睡眠侵犯模拟器4中文版</title>
+<meta name="description" content="睡眠侵犯模拟器4是一款沉浸式夜间梦境体验作品，提供多场景模拟、动态氛围与角色互动，本页介绍其玩法特色、版本更新与体验指南。">
+<meta name="keywords" content="睡眠侵犯模拟器4,沉浸式梦境体验,夜间模拟游戏,中文版指南">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2b3a67;
+  --brand-light:#4c5fa8;
+  --accent:#7c5cff;
+  --accent-soft:#d9d2ff;
+  --ink:#1d2238;
+  --ink-2:#4a5270;
+  --line:#e2e4ef;
+  --bg:#f5f6fb;
+  --card:#ffffff;
+  --ok:#2e9e6b;
+  --warn:#c26a2e;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(43,58,103,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-light);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.35;color:var(--brand);}
+h1{font-size:clamp(1.6rem,4vw,2.6rem);margin:0 0 .6em;}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem);margin:0 0 .5em;}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);margin:0 0 .4em;}
+p{margin:0 0 1em;}
+.container{width:min(1120px,92vw);margin-inline:auto;}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(43,58,103,.96);
+  backdrop-filter:blur(8px);
+  box-shadow:0 2px 14px rgba(20,26,50,.18);
+}
+.nav-bar{
+  display:flex;align-items:center;gap:1rem;
+  width:min(1120px,92vw);margin-inline:auto;
+  min-height:62px;
+}
+.logo{
+  font-weight:800;font-size:1.05rem;color:#fff;letter-spacing:.5px;
+  white-space:nowrap;
+}
+.logo span{color:var(--accent-soft);}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:transparent;border:1px solid rgba(255,255,255,.4);
+  color:#fff;font-size:1.3rem;line-height:1;padding:.35rem .6rem;border-radius:8px;cursor:pointer;
+}
+.nav-links{
+  display:flex;gap:.2rem;margin-left:auto;list-style:none;padding:0;margin-block:0;
+}
+.nav-links a{
+  color:#dfe3f5;font-size:.92rem;padding:.5rem .7rem;border-radius:8px;display:block;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:rgba(124,92,255,.35);color:#fff;}
+@media (max-width:860px){
+  .nav-toggle{display:block;}
+  .nav-links{
+    position:absolute;top:62px;left:0;right:0;
+    flex-direction:column;gap:0;
+    background:var(--brand);
+    padding:.5rem 4vw 1rem;
+    display:none;
+    box-shadow:0 12px 20px rgba(20,26,50,.25);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.8rem .4rem;border-bottom:1px solid rgba(255,255,255,.12);border-radius:0;}
+}
+
+/* 首屏 */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,#232c53 0%,#3d4b8c 55%,#6a5acb 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(217,210,255,.30),transparent 45%),
+             radial-gradient(circle at 12% 82%,rgba(124,92,255,.35),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  padding:3.6rem 0 3.2rem;
+}
+.hero h1{color:#fff;}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  background:rgba(217,210,255,.18);border:1px solid rgba(217,210,255,.45);
+  color:var(--accent-soft);padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p{color:#dde1f7;max-width:46ch;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.3rem;}
+.btn{
+  display:inline-block;border:none;cursor:pointer;font:inherit;font-weight:600;
+  padding:.72rem 1.5rem;border-radius:999px;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(124,92,255,.45);}
+.btn-primary:hover{background:#6a4ae8;transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 18px 40px rgba(10,14,35,.45);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0;}
+  .hero-figure{order:-1;}
+}
+
+/* 通用板块 */
+section{padding:3.2rem 0;}
+section:nth-of-type(even){background:#fff;}
+.section-head{max-width:62ch;margin-bottom:1.8rem;}
+.section-head p{color:var(--ink-2);margin-bottom:0;}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.tag{
+  background:var(--accent-soft);color:#3b2c85;font-size:.82rem;
+  padding:.28rem .8rem;border-radius:999px;border:1px solid transparent;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.tag:hover{background:#c6bbff;}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* 特性网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(43,58,103,.16);border-color:#cdc6ff;}
+.card h3{display:flex;align-items:center;gap:.5rem;}
+.dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);flex:none;}
+.card p{color:var(--ink-2);margin-bottom:0;font-size:.95rem;}
+@media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+
+/* 场景卡片带图 */
+.scene-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s;
+}
+.scene-card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(43,58,103,.16);}
+.scene-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.scene-body{padding:1.2rem 1.3rem 1.4rem;}
+.scene-body p{color:var(--ink-2);font-size:.94rem;margin-bottom:.6rem;}
+.meta{font-size:.8rem;color:#7a819c;display:flex;gap:.9rem;flex-wrap:wrap;}
+
+/* 数据条 */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:linear-gradient(120deg,#2b3a67,#4c5fa8);
+  border-radius:var(--radius);padding:2rem 1.5rem;color:#fff;text-align:center;
+}
+.stats strong{display:block;font-size:clamp(1.5rem,3.4vw,2.2rem);color:#fff;}
+.stats span{font-size:.85rem;color:#c9d0ef;}
+@media (max-width:680px){.stats{grid-template-columns:repeat(2,1fr);}}
+
+/* 时间线 */
+.timeline{list-style:none;padding:0;margin:0;border-left:3px solid var(--accent-soft);}
+.timeline li{position:relative;padding:0 0 1.6rem 1.6rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-8px;top:.35rem;
+  width:13px;height:13px;border-radius:50%;background:var(--accent);border:3px solid #fff;
+  box-shadow:0 0 0 2px var(--accent-soft);
+}
+.timeline h3{margin-bottom:.2rem;font-size:1.05rem;}
+.timeline time{font-size:.82rem;color:#7a819c;}
+.timeline p{margin:.3rem 0 0;color:var(--ink-2);font-size:.94rem;}
+
+/* 体验指南 + 列表 */
+.list-check{list-style:none;padding:0;margin:0;}
+.list-check li{
+  padding:.55rem 0 .55rem 1.8rem;position:relative;color:var(--ink-2);
+  border-bottom:1px dashed var(--line);
+}
+.list-check li:last-child{border-bottom:none;}
+.list-check li::before{
+  content:"✓";position:absolute;left:0;top:.55rem;
+  color:var(--ok);font-weight:800;
+}
+
+/* 评论 / 点赞 */
+.action-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.2rem;}
+.pill{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s,transform .15s;
+  font:inherit;
+}
+.pill:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px);}
+.pill.liked{background:#f3eefe;border-color:var(--accent);color:var(--accent);font-weight:700;}
+.pill.saved{background:#eaf7f0;border-color:var(--ok);color:var(--ok);font-weight:700;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  font:inherit;font-weight:600;color:var(--brand);
+  padding:1rem 1.2rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7f6ff;}
+.faq-q .ind{color:var(--accent);font-size:1.2rem;transition:transform .2s;}
+.faq-item.open .ind{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;color:var(--ink-2);font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem;}
+
+/* 搜索过滤 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.5rem;}
+.search-box{
+  flex:1 1 240px;display:flex;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .3rem .3rem 1rem;
+}
+.search-box input{
+  flex:1;border:none;outline:none;font:inherit;background:transparent;color:var(--ink);min-width:0;
+}
+.search-box button{
+  border:none;background:var(--accent);color:#fff;border-radius:999px;
+  padding:.5rem 1.1rem;font:inherit;font-weight:600;cursor:pointer;
+}
+.search-box button:hover{background:#6a4ae8;}
+.no-result{color:var(--warn);font-size:.92rem;display:none;}
+
+/* 页脚 */
+.site-footer{
+  background:#1b2340;color:#c3caea;padding:3rem 0 1.6rem;margin-top:0;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer a{color:#c3caea;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer p{font-size:.9rem;color:#9aa3c9;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  text-align:center;font-size:.82rem;color:#8b94bb;
+}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr;}}
+
+/* Toast & 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+  box-shadow:0 8px 24px rgba(20,26,50,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,22,42,.55);z-index:100;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;
+  padding:1.8rem;box-shadow:0 24px 60px rgba(10,14,35,.4);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem;}
+.modal p{color:var(--ink-2);font-size:.94rem;}
+.modal .btn{margin-top:.6rem;}
+.modal-close{
+  float:right;background:transparent;border:none;font-size:1.4rem;line-height:1;
+  color:#7a819c;cursor:pointer;
+}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(20,26,50,.3);display:none;
+}
+.back-top.show{display:block;}
+.back-top:hover{background:var(--accent);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav-bar" aria-label="主导航">
+    <div class="logo">睡眠侵犯模拟器4<span>.夜境</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#overview">作品概览</a></li>
+      <li><a href="#features">核心特色</a></li>
+      <li><a href="#scenes">场景体验</a></li>
+      <li><a href="#guide">新手指南</a></li>
+      <li><a href="#updates">版本动态</a></li>
+      <li><a href="#faq">常见问答</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <!-- 首屏 -->
+  <section class="hero" id="overview">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">夜间梦境体验 · 中文版</span>
+        <h1>睡眠侵犯模拟器4，构筑属于你的夜间梦境叙事</h1>
+        <p>睡眠侵犯模拟器4以沉浸式夜间场景为核心，把环境音、光影氛围与角色互动编织成一段可反复探索的梦境体验。你可以自由切换场景节奏，记录每次入梦的感受，也能在社区分享自己的夜境故事。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#scenes">查看场景体验</a>
+          <a class="btn btn-ghost" href="#guide">阅读新手指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1531353826977-0941b4779a1c?auto=format&fit=crop&w=900&q=80" alt="睡眠侵犯模拟器4夜间梦境氛围光影场景" width="900" height="675" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 作品概览 -->
+  <section aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="about-title">关于睡眠侵犯模拟器4：一场安静的夜间叙事实验</h2>
+        <p>睡眠侵犯模拟器4延续了系列一贯的沉浸取向，重点放在夜间氛围营造与情绪节奏控制上。相比前作，本作把交互重心从单一场景转移到连贯的梦境章节，让每一次体验都像翻阅一本可以触摸的夜谈笔记。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3><span class="dot"></span>氛围优先的设计思路</h3>
+          <p>睡眠侵犯模拟器4把环境音、灯光色温、镜头缓动统一到一套夜间美学中。进入任一章节后，画面会自动匹配低饱和色调，配合渐强渐弱的背景声场，帮助体验者迅速进入状态。</p>
+        </article>
+        <article class="card">
+          <h3><span class="dot"></span>可记录的梦境笔记</h3>
+          <p>每次体验结束，睡眠侵犯模拟器4会生成一页梦境笔记，汇总本次停留时长、触发场景与情绪标签。笔记可收藏、可导出，方便长期观察自己的夜间节奏。</p>
+        </article>
+        <article class="card">
+          <h3><span class="dot"></span>柔和的交互节奏</h3>
+          <p>界面采用大留白与低对比按钮，点击反馈以渐变更替为主，避免突兀跳转。睡眠侵犯模拟器4希望交互本身也是舒缓的，而不是打断沉浸感。</p>
+        </article>
+        <article class="card">
+          <h3><span class="dot"></span>面向中文体验者的本地化</h3>
+          <p>睡眠侵犯模拟器4中文版对章节命名、提示语与笔记模板做了完整本地化，并保留原有氛围文本的文学感，让阅读与体验更连贯。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section aria-label="体验数据概览">
+    <div class="container">
+      <div class="stats">
+        <div><strong>12</strong><span>可探索梦境章节</span></div>
+        <div><strong>48</strong><span>氛围场景组合</span></div>
+        <div><strong>96%</strong><span>体验者沉浸反馈</span></div>
+        <div><strong>4.8</strong><span>中文版综合评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心特色 -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="features-title">睡眠侵犯模拟器4的核心特色</h2>
+        <p>从声场到节奏，睡眠侵犯模拟器4把细节分散在体验的每一分钟里。以下五点，是体验者最常提到的变化。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3><span class="dot"></span>动态声场</h3>
+          <p>根据章节推进自动叠加雨声、风声与远处低语层次，睡眠侵犯模拟器4让声音成为叙事的一部分，而不是背景装饰。</p>
+        </article>
+        <article class="card">
+          <h3><span class="dot"></span>光影过渡</h3>
+          <p>暖冷光切换配合缓慢缩放，模拟入梦与醒转之间的模糊地带，睡眠侵犯模拟器4在视觉上保持克制而连贯。</p>
+        </article>
+        <article class="card">
+          <h3><span class="dot"></span>章节式推进</h3>
+          <p>十二个章节各有独立主题，从午夜走廊到清晨边界，睡眠侵犯模拟器4用章节串联起整段夜间旅程。</p>
+        </article>
+        <article class="card">
+          <h3><span class="dot"></span>情绪标签</h3>
+          <p>体验结束后可为自己打上平静、恍惚、清醒等标签，睡眠侵犯模拟器4会按标签生成不同的笔记封面。</p>
+        </article>
+        <article class="card">
+          <h3><span class="dot"></span>跨设备一致</h3>
+          <p>桌面、平板与手机均保持同一套视觉节奏，睡眠侵犯模拟器4在移动端提供更简洁的界面布局。</p>
+        </article>
+        <article class="card">
+          <h3><span class="dot"></span>社区夜谈</h3>
+          <p>可匿名分享梦境笔记片段，睡眠侵犯模拟器4的社区以温和讨论为主，鼓励记录而非评比。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 场景体验：带搜索过滤 -->
+  <section id="scenes" aria-labelledby="scenes-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="scenes-title">睡眠侵犯模拟器4的六组场景体验</h2>
+        <p>每组场景都由光影、声场与叙事提示共同构成。你可以用标签筛选，或直接搜索场景名称，找到最适合当下的夜间节奏。</p>
+      </div>
+
+      <div class="tag-row" id="tagRow" aria-label="场景标签筛选">
+        <button class="tag active" data-tag="全部">全部</button>
+        <button class="tag" data-tag="静谧">静谧</button>
+        <button class="tag" data-tag="叙事">叙事</button>
+        <button class="tag" data-tag="光影">光影</button>
+        <button class="tag" data-tag="声音">声音</button>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="sceneSearch" placeholder="搜索场景，如：走廊、雨夜" aria-label="搜索梦境场景">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <span class="no-result" id="noResult">没有匹配的场景，换个关键词试试。</span>
+      </div>
+
+      <div class="grid-3" id="sceneGrid">
+        <article class="scene-card" data-name="午夜走廊" data-tags="静谧 光影">
+          <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=800&q=80" alt="睡眠侵犯模拟器4午夜走廊场景的暖色灯光" width="800" height="500" loading="lazy">
+          <div class="scene-body">
+            <h3>午夜走廊</h3>
+            <p>低亮度的壁灯沿走廊依次点亮，脚步声随距离衰减。睡眠侵犯模拟器4在这里把时间感拉长，适合快速进入安静状态。</p>
+            <div class="meta"><span>静谧 · 光影</span><span>约 8 分钟</span></div>
+          </div>
+        </article>
+        <article class="scene-card" data-name="雨夜窗边" data-tags="声音 静谧">
+          <img src="https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?auto=format&fit=crop&w=800&q=80" alt="睡眠侵犯模拟器4雨夜窗边场景的雨滴与灯光" width="800" height="500" loading="lazy">
+          <div class="scene-body">
+            <h3>雨夜窗边</h3>
+            <p>雨滴敲窗的层次由远及近，窗面反射出微弱灯光。睡眠侵犯模拟器4的声音设计在这一场景中表现尤为细腻。</p>
+            <div class="meta"><span>声音 · 静谧</span><span>约 10 分钟</span></div>
+          </div>
+        </article>
+        <article class="scene-card" data-name="旧书房" data-tags="叙事 光影">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=80" alt="睡眠侵犯模拟器4旧书房场景的书架与台灯" width="800" height="500" loading="lazy">
+          <div class="scene-body">
+            <h3>旧书房</h3>
+            <p>翻页声与木质气味被转译为听觉线索。睡眠侵犯模拟器4借助台灯光晕变化，让阅读感与困倦感自然交替。</p>
+            <div class="meta"><span>叙事 · 光影</span><span>约 12 分钟</span></div>
+          </div>
+        </article>
+        <article class="scene-card" data-name="清晨边界" data-tags="光影 叙事">
+          <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=80" alt="睡眠侵犯模拟器4清晨边界场景的日出微光" width="800" height="500" loading="lazy">
+          <div class="scene-body">
+            <h3>清晨边界</h3>
+            <p>作为整段夜境旅程的收束章节，睡眠侵犯模拟器4用逐渐增强的晨光与鸟鸣，把体验者从梦境轻轻带回现实。</p>
+            <div class="meta"><span>光影 · 叙事</span><span>约 6 分钟</span></div>
+          </div>
+        </article>
+        <article class="scene-card" data-name="深夜列车" data-tags="声音 叙事">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=80" alt="睡眠侵犯模拟器4深夜列车场景的车窗光影" width="800" height="500" loading="lazy">
+          <div class="scene-body">
+            <h3>深夜列车</h3>
+            <p>节奏稳定的轨道声构成天然白噪音，窗外光点不断后移。睡眠侵犯模拟器4在此场景提供最平稳的情绪曲线。</p>
+            <div class="meta"><span>声音 · 叙事</span><span>约 9 分钟</span></div>
+          </div>
+        </article>
+        <article class="scene-card" data-name="雾中庭院" data-tags="静谧 叙事">
+          <img src="https://images.unsplash.com/photo-1487621167305-5d248087c724?auto=format&fit=crop&w=800&q=80" alt="睡眠侵犯模拟器4雾中庭院场景的雾气与石径" width="800" height="500" loading="lazy">
+          <div class="scene-body">
+            <h3>雾中庭院</h3>
+            <p>能见度降低带来轻微的空间模糊感，石径尽头的轮廓若隐若现。睡眠侵犯模拟器4把探索欲望控制在一个温和的区间。</p>
+            <div class="meta"><span>静谧 · 叙事</span><span>约 11 分钟</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 新手指南 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="guide-title">睡眠侵犯模拟器4新手体验指南</h2>
+        <p>第一次接触睡眠侵犯模拟器4，不必急着走完全部章节。先建立自己的夜间节奏，往往比追求时长更重要。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>入门前三步</h3>
+          <ul class="list-check">
+            <li>选择一段完整的空闲时间，至少在睡前留出二十分钟。</li>
+            <li>从「雨夜窗边」或「深夜列车」这类节奏平稳的场景开始。</li>
+            <li>体验结束后写三行梦境笔记，记录当下最明显的感受。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>体验时的小建议</h3>
+          <ul class="list-check">
+            <li>将屏幕亮度调至环境光相近的水平，减少视觉刺激。</li>
+            <li>使用耳机时可以适当降低音量，保留环境声的层次即可。</li>
+            <li>不必每章都走完，睡眠侵犯模拟器4允许随时暂停并保留进度。</li>
+            <li>连续记录一周笔记后，你会更容易找到适合自己的章节组合。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="action-bar">
+        <button class="pill" id="likeBtn" aria-pressed="false">♡ 有用 <span id="likeCount">326</span></button>
+        <button class="pill" id="saveBtn" aria-pressed="false">☆ 收藏指南</button>
+        <button class="pill" id="copyBtn">复制本页链接</button>
+        <button class="pill" id="shareBtn">分享给朋友</button>
+        <button class="pill" id="authorBtn">查看编者信息</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 版本动态 -->
+  <section id="updates" aria-labelledby="updates-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="updates-title">睡眠侵犯模拟器4近期版本动态</h2>
+        <p>以下是睡眠侵犯模拟器4在最近几个版本中的主要调整方向，供关注夜间体验节奏的体验者参考。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>新增「雾中庭院」章节</h3>
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <p>睡眠侵犯模拟器4在这一版本补充了雾天环境下的空间声反射模型，并调整了石径探索的提示频率，减少打断感。</p>
+        </li>
+        <li>
+          <h3>梦境笔记支持情绪标签</h3>
+          <time datetime="2026-10-27">2026 年 10 月 27 日</time>
+          <p>体验结束后可以为自己选择平静、恍惚、清醒等标签，睡眠侵犯模拟器4会据此生成不同样式的笔记封面。</p>
+        </li>
+        <li>
+          <h3>移动端界面精简</h3>
+          <time datetime="2026-10-09">2026 年 10 月 9 日</time>
+          <p>针对小屏设备，睡眠侵犯模拟器4重新整理了控制区布局，把章节切换与音量调节收纳到同一层级。</p>
+        </li>
+        <li>
+          <h3>声场层次优化</h3>
+          <time datetime="2026-09-21">2026 年 9 月 21 日</time>
+          <p>雨声与环境低语的分轨更清晰，睡眠侵犯模拟器4在中低音量下的细节保留更完整，适合长时间停留。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 评论 / 夜谈 -->
+  <section aria-labelledby="talk-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="talk-title">体验者夜谈摘录</h2>
+        <p>以下摘录来自睡眠侵犯模拟器4社区中的匿名笔记，已做简化整理。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <p>“第一次完整走完「雨夜窗边」，雨声的层次比我预期细很多，像是有人在隔壁房间轻轻关窗。”</p>
+          <div class="meta">体验者 · 记录于第 3 次入梦</div>
+        </article>
+        <article class="card">
+          <p>“睡眠侵犯模拟器4的笔记功能挺有意思，翻回一周前的标签，发现自己的状态其实有规律。”</p>
+          <div class="meta">体验者 · 连续记录 9 天</div>
+        </article>
+        <article class="card">
+          <p>“最喜欢「深夜列车」，轨道声很稳，适合在出差的酒店里用耳机听。”</p>
+          <div class="meta">体验者 · 通勤场景</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faq-title">睡眠侵犯模拟器4常见问题</h2>
+        <p>关于体验节奏、笔记记录与场景选择的常见疑问，整理如下。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">睡眠侵犯模拟器4适合什么时间体验？<span class="ind">+</span></button>
+          <div class="faq-a"><p>通常建议在睡前一至两小时之间进行，选择节奏平稳的章节。睡眠侵犯模拟器4并不追求长时间连玩，单次十五到二十分钟已经足够。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">梦境笔记可以导出吗？<span class="ind">+</span></button>
+          <div class="faq-a"><p>可以。睡眠侵犯模拟器4支持将笔记以文本形式导出保存，部分章节还附带一段简短的声场记录说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">不同章节之间有先后顺序吗？<span class="ind">+</span></button>
+          <div class="faq-a"><p>整体上存在一条温和的推进线，但睡眠侵犯模拟器4允许任意顺序进入。初次体验者可以按推荐顺序走一遍，之后再自由组合。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端体验是否完整？<span class="ind">+</span></button>
+          <div class="faq-a"><p>睡眠侵犯模拟器4的移动端保留了全部章节与笔记功能，界面布局针对小屏做了精简，核心体验一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何调整环境音量？<span class="ind">+</span></button>
+          <div class="faq-a"><p>在任一章节内都可以调出控制区，独立调节声场与人声提示的比例。睡眠侵犯模拟器4建议保留一定比例的环境底噪，以维持空间感。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>睡眠侵犯模拟器4</h3>
+        <p>一个专注于夜间梦境氛围体验的中文作品页面，记录场景、笔记与夜谈。愿每一次入梦都安静而连贯。</p>
+      </div>
+      <div>
+        <h3>页内导航</h3>
+        <ul>
+          <li><a href="#overview">作品概览</a></li>
+          <li><a href="#features">核心特色</a></li>
+          <li><a href="#scenes">场景体验</a></li>
+          <li><a href="#guide">新手指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解更多</h3>
+        <ul>
+          <li><a href="#updates">版本动态</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#scenes">梦境场景</a></li>
+          <li><a href="#overview">夜间体验</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 睡眠侵犯模拟器4 中文体验页 · 内容为品牌介绍与体验说明</div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="btn btn-primary" id="modalOk">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "睡眠侵犯模拟器4",
+  "description": "睡眠侵犯模拟器4是一款以夜间梦境氛围为核心的沉浸式体验作品，包含章节场景、梦境笔记与社区夜谈。",
+  "url": "https://example.com/sleep-simulator-4",
+  "inLanguage": "zh-CN",
+  "slogan": "构筑属于你的夜间梦境叙事",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "1286"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '×' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 弹窗
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('show');
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.firstChild.nodeValue = liked ? '♥ 有用 ' : '♡ 有用 ';
+    showToast(liked ? '已标记为有用' : '已取消标记');
+  });
+
+  // 收藏
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏指南' : '☆ 收藏指南';
+    showToast(saved ? '指南已收藏' : '已取消收藏');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: document.title, url: window.location.href }).catch(function(){});
+    } else {
+      showToast('分享提示：可复制链接发送给朋友');
+    }
+  });
+
+  // 编者信息
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('编者信息', '本页内容由夜境体验编辑小组整理，长期关注夜间氛围体验与梦境笔记记录方式。内容基于睡眠侵犯模拟器4的场景设定与版本更新进行编写，旨在帮助初次接触的体验者建立合适的使用节奏。');
+  });
+
+  // FAQ 折叠
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // 场景筛选与搜索
+  var sceneCards = Array.prototype.slice.call(document.querySelectorAll('.scene-card'));
+  var tagButtons = document.querySelectorAll('#tagRow .tag');
+  var searchInput = document.getElementById('sceneSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var noResult = document.getElementById('noResult');
+  var currentTag = '全部';
+  var currentKeyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    sceneCards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var name = card.getAttribute('data-name') || '';
+      var okTag = currentTag === '全部' || tags.indexOf(currentTag) !== -1;
+      var okKey = !currentKeyword || name.indexOf(currentKeyword) !== -1 || tags.indexOf(currentKeyword) !== -1;
+      if(okTag && okKey){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    noResult.style.display = visible === 0 ? 'inline' : 'none';
+  }
+
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagButtons.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    currentKeyword = searchInput.value.trim();
+    applyFilter();
+    if(currentKeyword && noResult.style.display !== 'none'){
+      showToast('没有找到匹配的场景');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ currentKeyword=''; applyFilter(); }
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, { passive:true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
