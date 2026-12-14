@@ -1,0 +1,1082 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爸爸与女儿_父女亲子关系_陪伴成长的温柔时光</title>
+<meta name="description" content="爸爸与女儿专注父女亲子关系，分享陪伴成长、沟通教育、周末出游与成长记录的真实经验，让父爱成为女儿一生的底气。">
+<meta name="keywords" content="爸爸与女儿,父女亲子关系,陪伴成长,亲子沟通,亲子教育">
+<meta name="author" content="爸爸与女儿">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#3b6ea5;
+  --main-deep:#284b72;
+  --accent:#e08a5f;
+  --accent-soft:#f7e3d5;
+  --ink:#243244;
+  --ink-soft:#5a6b7d;
+  --line:#dde5ee;
+  --bg:#f4f7fb;
+  --bg-2:#eaf1f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(40,75,114,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+
+/* ---------- 顶栏 ---------- */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;min-height:64px;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.22rem;font-weight:800;color:var(--main-deep);
+  letter-spacing:.5px;white-space:nowrap;
+}
+.logo .dot{
+  width:34px;height:34px;border-radius:50%;
+  background:linear-gradient(135deg,var(--main),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;
+}
+.nav-links{
+  display:flex;gap:.25rem;margin-left:auto;list-style:none;flex-wrap:wrap;
+}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:10px;
+  color:var(--ink-soft);font-size:.94rem;font-weight:600;transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--bg-2);color:var(--main-deep)}
+.toggle{
+  display:none;margin-left:auto;background:var(--bg-2);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--main-deep);cursor:pointer;
+}
+.toggle:hover{background:var(--accent-soft)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eaf1f8 0%,#f4f7fb 55%,#fdf1e8 100%);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;
+  color:var(--main);background:#fff;border:1px solid var(--line);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4vw,2.9rem);line-height:1.3;
+  color:var(--main-deep);letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1 em{color:var(--accent);font-style:normal}
+.hero p.lead{color:var(--ink-soft);font-size:1.02rem;max-width:34rem;margin-bottom:1.5rem}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:12px;font-weight:700;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-main{background:var(--main);color:#fff;box-shadow:0 6px 16px rgba(59,110,165,.28)}
+.btn-main:hover{background:var(--main-deep);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--main-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;
+}
+.hero-tag{
+  position:absolute;left:-14px;bottom:18px;background:#fff;border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.85rem;color:var(--ink-soft);
+  border-left:4px solid var(--accent);
+}
+.hero-tag strong{display:block;color:var(--main-deep);font-size:1.05rem}
+
+/* ---------- 通用 section ---------- */
+section{padding:3.2rem 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head .kicker{
+  font-size:.78rem;font-weight:800;letter-spacing:2.5px;color:var(--accent);
+  text-transform:uppercase;
+}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--main-deep);
+  margin:.3rem 0 .6rem;line-height:1.4;
+}
+.sec-head p{color:var(--ink-soft);font-size:.97rem}
+.alt{background:var(--bg-2)}
+
+/* ---------- 数据条 ---------- */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);margin-top:-2.6rem;position:relative;z-index:5;
+}
+.stat{text-align:center;padding:.4rem}
+.stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.85rem);color:var(--main);line-height:1.3}
+.stat span{font-size:.84rem;color:var(--ink-soft)}
+
+/* ---------- 卡片网格 ---------- */
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(40,75,114,.16);border-color:#c9d9ea}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:.4s}
+.card:hover img{transform:scale(1.04)}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body .tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--main);
+  background:var(--bg-2);padding:.15rem .6rem;border-radius:999px;
+}
+.card-body h3{font-size:1.06rem;color:var(--main-deep);line-height:1.5}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:#8b9aab;margin-top:.4rem}
+
+/* ---------- 筛选 + 搜索 ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.8rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.32rem .5rem .32rem 1rem;
+}
+.search-box input{
+  border:none;outline:none;font-size:.9rem;width:11rem;color:var(--ink);background:transparent;font-family:inherit;
+}
+.search-box button{
+  border:none;background:var(--main);color:#fff;border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.search-box button:hover{background:var(--main-deep)}
+.no-result{
+  display:none;text-align:center;color:var(--ink-soft);padding:2rem 1rem;
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.95rem;
+}
+
+/* ---------- 长文双栏 ---------- */
+.two-col{display:grid;grid-template-columns:1.4fr .85fr;gap:2.2rem;align-items:start}
+.prose h3{color:var(--main-deep);font-size:1.15rem;margin:1.3rem 0 .5rem}
+.prose h3:first-child{margin-top:0}
+.prose p{color:var(--ink-soft);font-size:.96rem;margin-bottom:.9rem}
+.prose blockquote{
+  border-left:4px solid var(--accent);background:#fff;padding:1rem 1.2rem;
+  border-radius:0 12px 12px 0;color:var(--main-deep);font-size:.95rem;margin:1.2rem 0;
+  box-shadow:var(--shadow);
+}
+.side{padding:1.5rem;}
+.side-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.side-card h3{font-size:1.02rem;color:var(--main-deep);margin-bottom:.9rem}
+.side-list{list-style:none;display:flex;flex-direction:column;gap:.75rem}
+.side-list li{font-size:.9rem;color:var(--ink-soft);display:flex;gap:.6rem}
+.side-list li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9}
+.side-cta{margin-top:1.2rem;display:flex;flex-direction:column;gap:.6rem}
+.side-cta .btn{text-align:center}
+
+/* ---------- 时间线 ---------- */
+.timeline{position:relative;padding-left:1.6rem;margin-top:1rem}
+.timeline::before{
+  content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--main),var(--accent));
+}
+.tl-item{position:relative;padding:0 0 1.6rem 1rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.52rem;top:.45rem;width:12px;height:12px;
+  border-radius:50%;background:#fff;border:3px solid var(--main);
+}
+.tl-item:nth-child(even)::before{border-color:var(--accent)}
+.tl-item h4{font-size:1rem;color:var(--main-deep);margin-bottom:.2rem}
+.tl-item span{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.tl-item p{font-size:.9rem;color:var(--ink-soft);margin-top:.2rem}
+
+/* ---------- 语录 ---------- */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.quote{
+  background:#fff;border-radius:var(--radius);padding:1.5rem;border:1px solid var(--line);
+  box-shadow:var(--shadow);position:relative;transition:.25s;
+}
+.quote:hover{transform:translateY(-4px);border-color:#c9d9ea}
+.quote::before{
+  content:"“";font-size:3rem;color:var(--accent);opacity:.35;
+  position:absolute;top:.1rem;right:1rem;font-family:Georgia,serif;line-height:1;
+}
+.quote p{font-size:.94rem;color:var(--ink-soft);margin-bottom:1rem}
+.quote strong{font-size:.88rem;color:var(--main-deep)}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:52rem;margin-inline:auto}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--main-deep);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--bg-2)}
+.faq-q .ico{color:var(--accent);font-size:1.2rem;transition:.25s;flex:none}
+.faq-item.open .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;font-size:.92rem;color:var(--ink-soft)}
+
+/* ---------- 互动条/订阅 ---------- */
+.cta-band{
+  background:linear-gradient(135deg,var(--main-deep),var(--main) 60%,#4b83bd);
+  border-radius:22px;padding:2.6rem 2rem;color:#fff;text-align:center;
+  box-shadow:0 18px 40px rgba(40,75,114,.24);
+}
+.cta-band h2{font-size:clamp(1.3rem,2.5vw,1.8rem);margin-bottom:.6rem}
+.cta-band p{color:#dce9f6;font-size:.95rem;max-width:38rem;margin:0 auto 1.4rem}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.cta-actions .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.cta-actions .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;border-color:#fff}
+
+/* ---------- 互动按钮组 ---------- */
+.action-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.42rem 1rem;font-size:.86rem;font-weight:600;color:var(--ink-soft);
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.act:hover{border-color:var(--main);color:var(--main)}
+.act.on{background:var(--accent-soft);border-color:var(--accent);color:#b85c2f}
+.act.on.like{background:#e6f0fb;border-color:var(--main);color:var(--main-deep)}
+
+/* ---------- 评论 ---------- */
+.comments{max-width:52rem;margin:1.6rem auto 0}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;margin-bottom:.8rem;
+}
+.comment .who{font-size:.86rem;font-weight:700;color:var(--main-deep)}
+.comment .when{font-size:.76rem;color:#9aa9ba;margin-left:.5rem}
+.comment p{font-size:.9rem;color:var(--ink-soft);margin-top:.3rem}
+.comment.hidden{display:none}
+
+/* ---------- 页脚 ---------- */
+footer{background:#20344b;color:#b9c8d8;padding:2.8rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer p{font-size:.88rem;line-height:1.9}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:.5rem;font-size:.88rem}
+footer a{color:#b9c8d8}
+footer a:hover{color:var(--accent)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8fa3b8;
+}
+.share-mini{display:flex;gap:.6rem;margin-top:.8rem;flex-wrap:wrap}
+.share-mini button{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#dce9f6;
+  border-radius:8px;padding:.3rem .7rem;font-size:.78rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.share-mini button:hover{background:rgba(255,255,255,.2);color:#fff}
+
+/* ---------- 返回顶部 & Toast ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:44px;height:44px;border-radius:50%;
+  background:var(--main);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(40,75,114,.35);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--main-deep);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#243244;color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 10px 26px rgba(0,0,0,.24);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 弹窗 ---------- */
+.modal{
+  position:fixed;inset:0;background:rgba(25,40,58,.55);display:none;
+  place-items:center;padding:1rem;z-index:90;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;max-height:88vh;overflow:auto;
+}
+.modal-box h3{color:var(--main-deep);margin-bottom:.6rem;font-size:1.15rem}
+.modal-box p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.8rem}
+.modal-box .close{
+  position:absolute;top:.7rem;right:.9rem;background:none;border:none;font-size:1.4rem;
+  color:#9aa9ba;cursor:pointer;line-height:1;
+}
+.modal-box .close:hover{color:var(--accent)}
+.modal-box textarea,.modal-box input{
+  width:100%;font-family:inherit;font-size:.9rem;border:1px solid var(--line);
+  border-radius:10px;padding:.6rem .8rem;margin-bottom:.7rem;color:var(--ink);resize:vertical;
+}
+.modal-box textarea:focus,.modal-box input:focus{outline:2px solid var(--main)}
+.modal-box .btn{width:100%}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .grid-cards{grid-template-columns:repeat(2,1fr)}
+  .quotes{grid-template-columns:repeat(2,1fr)}
+  .two-col{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav{flex-wrap:wrap}
+  .toggle{display:inline-block}
+  .nav-links{
+    display:none;flex-direction:column;width:100%;margin-left:0;
+    padding:.6rem 0 .2rem;border-top:1px solid var(--line);gap:.15rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .7rem;width:100%}
+  .stats{grid-template-columns:repeat(2,1fr);padding:1.2rem}
+  .grid-cards{grid-template-columns:1fr}
+  .quotes{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  section{padding:2.4rem 0}
+  .hero{padding:2.2rem 0 2.6rem}
+  .hero-tag{left:0}
+  .foot-grid{grid-template-columns:1fr}
+  .cta-band{padding:2rem 1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a href="#top" class="logo"><span class="dot" aria-hidden="true">爸</span>爸爸与女儿</a>
+      <button class="toggle" id="navToggle" aria-label="展开导航" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于父女</a></li>
+        <li><a href="#stories">相处日常</a></li>
+        <li><a href="#guide">陪伴指南</a></li>
+        <li><a href="#timeline">成长时间线</a></li>
+        <li><a href="#voices">她们的声音</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">父女关系 · 温柔陪伴</span>
+        <h1 id="heroTitle">爸爸与女儿，是彼此<em>一生的底气</em></h1>
+        <p class="lead">爸爸与女儿之间的亲密，不靠轰轰烈烈，而藏在每天出门前的一句叮嘱、放学路上的并肩与睡前的一盏灯里。我们记录父女相处的细节，也分享陪伴成长的方法，让每一次陪伴都算数。</p>
+        <div class="btn-row">
+          <a class="btn btn-main" href="#stories">看真实相处日常</a>
+          <a class="btn btn-ghost" href="#guide">领取陪伴指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=900&q=70" alt="爸爸牵着女儿的手在公园小路上散步的温馨画面" width="900" height="675" loading="eager">
+        <figcaption class="hero-tag"><strong>每天 30 分钟</strong>专注的父女时光，胜过一整天心不在焉的陪伴</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <div class="wrap">
+    <div class="stats" role="list" aria-label="陪伴数据">
+      <div class="stat" role="listitem"><b>30 分钟</b><span>每日有效陪伴时长</span></div>
+      <div class="stat" role="listitem"><b>12 个</b><span>父女共处场景脚本</span></div>
+      <div class="stat" role="listitem"><b>6–14 岁</b><span>重点关注的成长阶段</span></div>
+      <div class="stat" role="listitem"><b>98%</b><span>女儿愿与父亲分享心事</span></div>
+    </div>
+  </div>
+
+  <!-- 关于 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About</span>
+        <h2 id="aboutTitle">关于爸爸与女儿这份关系</h2>
+        <p>父亲是女儿认识世界的第一位男性，也是她判断“自己是否值得被爱”的原始参照。爸爸与女儿的关系质量，往往比成绩单更长时间地影响一个女孩的自信心与安全感。</p>
+      </div>
+      <div class="two-col">
+        <div class="prose">
+          <h3>父亲的角色，正在被重新理解</h3>
+          <p>过去，父亲更多被看作家庭的经济支柱，教育孩子的责任常常落在母亲身上。但近十年，越来越多的父亲开始主动走进女儿的生活：接送上学、陪练钢琴、一起做饭、共同完成一次长途骑行。爸爸与女儿的日常，从“偶尔出现”变成了“持续在场”。</p>
+          <p>这种变化带来的影响是可见的。父亲参与度更高的女孩，通常在面对陌生人时更放松，在团队中更愿意表达自己的观点，也更容易在受到挫折后重新站起来。她们知道，家里有一位坚定而不评判的支持者。</p>
+          <h3>被看见的女儿，更有力量</h3>
+          <p>爸爸与女儿之间最珍贵的，不是父亲给了多少物质条件，而是父亲是否愿意认真听女儿说完一句话。放下手机、蹲下来平视、把“你怎么又这样”换成“你当时是怎么想的”，这些微小的动作，会一点点积累成女儿心里的笃定。</p>
+          <blockquote>父爱不是替女儿挡住所有风雨，而是让她知道，风雨之后家里永远有一盏灯为她留着。</blockquote>
+          <p>我们在这里整理爸爸与女儿的相处经验、沟通技巧与成长记录，希望帮助更多父亲找到属于自己的陪伴节奏。不必成为完美爸爸，只要成为那个“女儿愿意主动分享”的爸爸。</p>
+        </div>
+        <aside class="side">
+          <div class="side-card">
+            <h3>我们会持续更新</h3>
+            <ul class="side-list">
+              <li>不同年龄段父女沟通的实用话术</li>
+              <li>周末两小时可完成的亲子小计划</li>
+              <li>女儿情绪低落时的父亲回应清单</li>
+              <li>父女共读书单与观影推荐</li>
+              <li>成长纪念册的记录方法与模板</li>
+            </ul>
+            <div class="side-cta">
+              <button class="btn btn-main" type="button" id="openSubmit">投稿你的父女故事</button>
+              <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+            </div>
+            <div class="action-row">
+              <button class="act like" id="likeBtn" type="button" aria-pressed="false">❤ 喜欢 <span id="likeCount">128</span></button>
+              <button class="act" id="favBtn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 相处日常（可筛选 + 搜索） -->
+  <section id="stories" class="alt" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Stories</span>
+        <h2 id="storiesTitle">爸爸与女儿的相处日常</h2>
+        <p>从清晨到深夜，从家到远方。这些场景或许平凡，却构成了一个女孩对“被爱”最具体的理解。点击标签筛选，或搜索你关心的场景。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="场景筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="morning" type="button">日常陪伴</button>
+        <button class="chip" data-filter="talk" type="button">沟通表达</button>
+        <button class="chip" data-filter="outdoor" type="button">户外出行</button>
+        <button class="chip" data-filter="record" type="button">成长记录</button>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索父女场景</label>
+          <input id="searchInput" type="search" placeholder="搜索场景，如 晨间 / 骑行">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid-cards" id="storyGrid">
+        <article class="card" data-cat="morning" data-keywords="晨间 早餐 陪伴 日常">
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=70" alt="爸爸和女儿在厨房一起准备早餐的日常场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">日常陪伴</span>
+            <h3>晨间的十分钟：爸爸与女儿的一天从厨房开始</h3>
+            <p>比闹钟早十分钟起床，和女儿一起把面包放进烤箱。她负责摆碗，爸爸负责倒牛奶，这段短短的协作，让她带着被需要的感觉出门。</p>
+            <div class="card-meta"><span>阅读 4 分钟</span><span>2026.11.28</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="talk" data-keywords="沟通 倾听 情绪 表达">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=70" alt="父亲耐心倾听女儿说话的亲子沟通画面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">沟通表达</span>
+            <h3>她不想说的时候，爸爸可以先做这三件事</h3>
+            <p>女儿放学回家闷闷不乐，追问只会让她关上房门。换成并排坐着、递一杯温水、说一句“我在这儿”，她反而更愿意慢慢开口。</p>
+            <div class="card-meta"><span>阅读 6 分钟</span><span>2026.11.21</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="outdoor" data-keywords="骑行 户外 周末 运动">
+          <img src="https://images.unsplash.com/photo-1502744688674-c619d1586c9e?auto=format&fit=crop&w=800&q=70" alt="爸爸与女儿周末在郊外绿道骑行" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">户外出行</span>
+            <h3>周末骑行计划：父女两个人的八公里</h3>
+            <p>不追求速度，只约定在中途的桥边休息。爸爸负责检查车胎，女儿负责规划路线，一段八公里的绿道成为两人共同的勋章。</p>
+            <div class="card-meta"><span>阅读 5 分钟</span><span>2026.11.15</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="record" data-keywords="成长记录 相册 手账 纪念">
+          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=70" alt="父女共同整理成长相册与手账的记录时光" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">成长记录</span>
+            <h3>一页一页记录：爸爸为女儿做的成长手账</h3>
+            <p>每季度写一页，记下她最近的爱好、说过的话、长高的厘米数。多年后回看，这些字迹会成为爸爸与女儿最私密的时光档案。</p>
+            <div class="card-meta"><span>阅读 3 分钟</span><span>2026.11.08</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="talk" data-keywords="挫折 鼓励 自信 沟通">
+          <img src="https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?auto=format&fit=crop&w=800&q=70" alt="爸爸蹲下来鼓励受挫的女儿重新尝试" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">沟通表达</span>
+            <h3>考试失利那天，爸爸说了一句什么</h3>
+            <p>“分数只说明这一次的题目，不说明你是谁。”女儿后来说，正是这句话让她在下次考试前没有选择逃避。</p>
+            <div class="card-meta"><span>阅读 4 分钟</span><span>2026.10.30</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="morning" data-keywords="睡前 阅读 故事 陪伴">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=70" alt="爸爸在睡前为女儿读故事书的温馨场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">日常陪伴</span>
+            <h3>睡前十五分钟，爸爸与女儿的共读仪式</h3>
+            <p>关掉大灯，只留一盏小灯。读一段书，再聊一句今天最开心的事。这个小小的仪式，让女儿在安全感中结束一天。</p>
+            <div class="card-meta"><span>阅读 4 分钟</span><span>2026.10.22</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的场景，试试“沟通”“户外”或清空筛选。</p>
+    </div>
+  </section>
+
+  <!-- 陪伴指南 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Guide</span>
+        <h2 id="guideTitle">爸爸与女儿的陪伴指南</h2>
+        <p>陪伴不是时间越长越好，而是让女儿在这段时间里感到被尊重、被理解。以下四组方法，适用于大多数家庭场景。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=800&q=70" alt="父亲与女儿面对面对话的场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">方法一</span>
+            <h3>先倾听，再回应</h3>
+            <p>女儿讲学校的事时，别急着评价对错。先复述她的感受：“听起来你有点委屈。”被理解的感觉，会让她下一次还愿意来找爸爸说。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1484665754804-74b091211472?auto=format&fit=crop&w=800&q=70" alt="爸爸与女儿一起做手工共同完成一件事" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">方法二</span>
+            <h3>共同完成一件事</h3>
+            <p>一起烤一次饼干、拼一个模型、修一盏台灯。共同目标比面对面谈话更自然，手上有事做，心里的话反而更容易说出口。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1541178735493-479c1a27ed24?auto=format&fit=crop&w=800&q=70" alt="父亲给女儿写下鼓励的小纸条" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">方法三</span>
+            <h3>把肯定说出口</h3>
+            <p>很多爸爸习惯默默付出。但女儿需要听到具体的肯定：“你今天主动帮同学，爸爸觉得很棒。”具体的赞美，比笼统的“你真乖”有力得多。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="女儿自信微笑的成长瞬间" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">方法四</span>
+            <h3>尊重她的边界</h3>
+            <p>到了青春期，女儿需要更多私人空间。爸爸可以保留固定的相处时间，但不强行追问细节。信任，是她走向独立时最稳的扶手。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=800&q=70" alt="爸爸陪女儿在户外观察自然" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">方法五</span>
+            <h3>一起走进自然</h3>
+            <p>每周安排一次户外活动，哪怕只是小区散步。自然场景中的松弛感，会让爸爸与女儿的对话更轻松，也更容易留下记忆点。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=70" alt="父女并肩坐在窗边安静相处的画面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">方法六</span>
+            <h3>允许沉默存在</h3>
+            <p>不必每次相处都热热闹闹。一起安静地看书、各自做事，也是陪伴。女儿会明白：和爸爸在一起，不说话也很自在。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section id="timeline" class="alt" aria-labelledby="tlTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Timeline</span>
+        <h2 id="tlTitle">爸爸与女儿的成长时间线</h2>
+        <p>不同年龄的女儿，需要不同方式的父爱。下面这条时间线，帮助爸爸理解自己在每个阶段可以扮演的角色。</p>
+      </div>
+      <div class="two-col">
+        <div class="timeline">
+          <div class="tl-item">
+            <span>3–6 岁</span>
+            <h4>游戏里的超级英雄</h4>
+            <p>这个阶段的女儿把爸爸当作最有趣的玩伴。多陪她搭积木、玩角色扮演，让她在游戏里体验被保护、被欣赏。</p>
+          </div>
+          <div class="tl-item">
+            <span>7–9 岁</span>
+            <h4>规则与勇气的示范者</h4>
+            <p>女儿开始进入学校体系。爸爸可以带着她制定小目标、学习面对失败，用行动示范什么是坚持与守信。</p>
+          </div>
+          <div class="tl-item">
+            <span>10–12 岁</span>
+            <h4>愿意倾听的树洞</h4>
+            <p>同伴关系变复杂，女儿的情绪也更细腻。爸爸需要减少说教，多做那个不评判、不打断的倾听者。</p>
+          </div>
+          <div class="tl-item">
+            <span>13–15 岁</span>
+            <h4>尊重边界的守护者</h4>
+            <p>青春期让她需要空间。爸爸可以保持固定的相处仪式，例如每周一次散步，但不强求她分享所有细节。</p>
+          </div>
+          <div class="tl-item">
+            <span>16 岁以后</span>
+            <h4>并肩而行的朋友</h4>
+            <p>她开始有自己的判断。爸爸的角色从管理者转向支持者，讨论未来、分享经验，成为她愿意主动商量的人。</p>
+          </div>
+        </div>
+        <aside class="side">
+          <div class="side-card">
+            <h3>延伸阅读</h3>
+            <ul class="side-list">
+              <li>爸爸与女儿的第一次长途旅行怎么规划</li>
+              <li>女儿进入青春期，父亲如何不缺席</li>
+              <li>如何用一次对话代替十次说教</li>
+              <li>父女共读书单：从绘本到小说</li>
+              <li>写给女儿的一封信，可以这样开头</li>
+            </ul>
+            <div class="action-row">
+              <button class="act" id="shareBtn" type="button">↗ 分享给朋友</button>
+              <button class="act" id="reportBtn" type="button">⚑ 内容反馈</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 声音 -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voicesTitle">她们的声音</h2>
+        <p>来自不同年龄的女儿，讲述父亲在自己生命里留下的痕迹。这些话，或许也是很多爸爸想听见的答案。</p>
+      </div>
+      <div class="quotes">
+        <article class="quote">
+          <p>小时候爸爸每天骑车送我上学，后座的风很冷，但他的背很暖。现在我上大学了，回家还是想坐一次他的车。</p>
+          <strong>—— 林同学，19 岁</strong>
+        </article>
+        <article class="quote">
+          <p>我考砸那次，他什么都没说，只带我去吃了碗面。吃到一半我哭了，他就把纸巾推过来。那一刻我知道，他站在我这边。</p>
+          <strong>—— 苏女士，27 岁</strong>
+        </article>
+        <article class="quote">
+          <p>我爸话不多，但我每次发朋友圈他都会点赞。后来我才知道，他把我的每条动态都截图存进了一个文件夹。</p>
+          <strong>—— 周同学，22 岁</strong>
+        </article>
+        <article class="quote">
+          <p>上初中时我嫌他管太多，和他冷战了一个月。后来他在我书桌上放了一本相册，全是我们以前的照片。我当晚就去跟他道歉了。</p>
+          <strong>—— 陈小姐，24 岁</strong>
+        </article>
+        <article class="quote">
+          <p>我第一次独自出远门，爸爸什么嘱咐都没说，只往我包里塞了一板药和一张写着家里地址的纸条。那张纸条我现在还留着。</p>
+          <strong>—— 何女士，31 岁</strong>
+        </article>
+        <article class="quote">
+          <p>爸爸今年六十岁，学会了用手机拍视频。他说想多记录一点我和他在一起的画面，以后自己走不动了还能看看。</p>
+          <strong>—— 吴同学，20 岁</strong>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行动号召 -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="ctaTitle">从今天开始，给女儿一段完整的陪伴</h2>
+        <p>不需要一次旅行、一份大礼。今晚关掉电视，陪她聊十分钟，或者一起读一页书。爸爸与女儿的故事，就是从这样的小事里长出来的。</p>
+        <div class="cta-actions">
+          <button class="btn btn-ghost" type="button" id="ctaSubmit">写下我的陪伴计划</button>
+          <button class="btn btn-ghost" type="button" id="ctaFav">收藏这份指南</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-inline:auto">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于爸爸与女儿的常见问答</h2>
+        <p>整理自读者来信中最常被问到的几个问题。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">工作太忙，怎么保证父女相处质量？<span class="ico">+</span></button>
+          <div class="faq-a"><p>关键不在总时长，而在稳定与专注。可以固定每天睡前十分钟、每周一次两小时的外出，把手机放远。女儿感受到的是“这段时间爸爸只属于我”，而不是陪伴了多久。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">女儿进入青春期，突然什么不愿说了怎么办？<span class="ico">+</span></button>
+          <div class="faq-a"><p>先减少追问，增加并肩相处的机会，例如一起做饭、开车接送。青春期女儿需要确认父亲尊重她的边界，当她感觉到安全感，自然会选择性开口。父亲要做的，是让门一直开着。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">爸爸不善表达，怎么让女儿感受到爱？<span class="ico">+</span></button>
+          <div class="faq-a"><p>行动同样有语言。记住她喜欢的口味、在她书包里放一张便签、准时出现在校门口，这些具体的小事会被女儿记住很久。表达不一定要说出口，但一定要被看见。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">父女之间发生争执，谁先低头？<span class="ico">+</span></button>
+          <div class="faq-a"><p>不必纠结谁先低头，重要的是修复关系。父亲可以主动说“刚才我语气重了，对不起”。愿意道歉的父亲，会让女儿学会如何健康地处理冲突，也更信任这段关系。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何记录爸爸与女儿的成长时光？<span class="ico">+</span></button>
+          <div class="faq-a"><p>选择一种能坚持的方式：每季度一页手账、每月一张合影、每年一封写给女儿的信。形式不重要，持续才重要。多年后，这些记录会成为父女之间无可替代的礼物。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论 -->
+  <section aria-labelledby="cmTitle">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-inline:auto">
+        <span class="kicker">Comments</span>
+        <h2 id="cmTitle">读者留言</h2>
+        <p>看看其他爸爸和女儿在这里留下了什么。</p>
+      </div>
+      <div class="comments">
+        <div class="comment">
+          <span class="who">老周</span><span class="when">2026.11.30</span>
+          <p>看完去接女儿放学了，她愣了一下，然后一路都在跟我讲班里的趣事。原来她一直在等我去接。</p>
+        </div>
+        <div class="comment">
+          <span class="who">小满</span><span class="when">2026.11.29</span>
+          <p>我爸爸就是那种不说但会做的人。看了这篇文章，我决定今晚给他打个电话。</p>
+        </div>
+        <div class="comment hidden extra">
+          <span class="who">阿凯</span><span class="when">2026.11.27</span>
+          <p>骑行那个计划太实用了，周末就带女儿去试。她说要负责画路线图，已经开始准备了。</p>
+        </div>
+        <div class="comment hidden extra">
+          <span class="who">罗女士</span><span class="when">2026.11.25</span>
+          <p>作为女儿的角度说一句：我们真的记得爸爸做过的每一件小事，哪怕他以为我们忘了。</p>
+        </div>
+        <div style="text-align:center;margin-top:1.2rem">
+          <button class="btn btn-ghost" type="button" id="moreComments">展开更多留言</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>爸爸与女儿</h4>
+        <p>记录爸爸与女儿之间的陪伴日常、沟通方法与成长故事，让每一位父亲都能找到与女儿相处的方式，让每一段父女关系都被认真对待。</p>
+        <div class="share-mini">
+          <button type="button" id="footShare">分享本站</button>
+          <button type="button" id="footCopy">复制链接</button>
+        </div>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于父女</a></li>
+          <li><a href="#stories">相处日常</a></li>
+          <li><a href="#guide">陪伴指南</a></li>
+          <li><a href="#timeline">成长时间线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多内容</h4>
+        <ul>
+          <li><a href="#voices">她们的声音</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#stories">场景搜索</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 爸爸与女儿 · 专注父女陪伴成长的内容社区</span>
+      <span>关键词：爸爸与女儿 · 父女亲子关系 · 陪伴成长</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿/反馈弹窗 -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="close" id="modalClose" type="button" aria-label="关闭">×</button>
+    <h3 id="modalTitle">投稿你的父女故事</h3>
+    <p id="modalDesc">写下你和女儿相处的一个瞬间，我们会挑选后在此展示。</p>
+    <input id="modalName" type="text" placeholder="你的称呼（选填）" maxlength="20">
+    <textarea id="modalText" rows="4" placeholder="例如：今天送女儿上学，她突然说……" maxlength="300"></textarea>
+    <button class="btn btn-main" id="modalSend" type="button">提交</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '× 关闭' : '☰ 菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---- 点赞 ---- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLike = 128;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    baseLike += liked ? 1 : -1;
+    likeCount.textContent = baseLike;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    toast(liked ? '已点赞，谢谢你的喜欢' : '已取消点赞');
+  });
+
+  /* ---- 收藏 ---- */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    toast(faved ? '已收藏，可在本地书签查看' : '已取消收藏');
+  });
+  document.getElementById('ctaFav').addEventListener('click', function(){
+    if(!faved){ favBtn.click(); } else { toast('这份指南已在你的收藏中'); }
+  });
+
+  /* ---- 复制链接 ---- */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制'); }, function(){ toast('复制失败，请手动复制地址栏'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制'); }catch(e){ toast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+  document.getElementById('footCopy').addEventListener('click', copyLink);
+
+  /* ---- 分享 ---- */
+  function share(){
+    if(navigator.share){
+      navigator.share({title:document.title, text:'爸爸与女儿的陪伴成长记录', url:window.location.href})
+        .then(function(){ toast('已打开分享'); })
+        .catch(function(){ toast('已取消分享'); });
+    } else {
+      toast('长按页面地址即可分享给朋友');
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click', share);
+  document.getElementById('footShare').addEventListener('click', share);
+
+  /* ---- 场景筛选 + 搜索 ---- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#storyGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentCat = 'all';
+  var currentKey = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.getAttribute('data-cat') === currentCat;
+      var key = currentKey.trim();
+      var text = (card.getAttribute('data-keywords') || '') + card.textContent;
+      var keyOk = key === '' || text.indexOf(key) !== -1;
+      var show = catOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+      if(currentCat !== 'all'){
+        toast('已筛选：' + chip.textContent);
+      }
+    });
+  });
+
+  function doSearch(){
+    currentKey = searchInput.value;
+    applyFilter();
+    if(currentKey.trim() !== ''){
+      var shown = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      toast(shown > 0 ? '找到 ' + shown + ' 个相关场景' : '没有匹配的场景');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keyup', function(e){ if(e.key === 'Enter'){ doSearch(); } });
+  searchInput.addEventListener('input', function(){ currentKey = searchInput.value; applyFilter(); });
+
+  /* ---- FAQ 折叠 ---- */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var ans = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ans.style.maxHeight = open ? (ans.scrollHeight + 'px') : '0px';
+      btn.querySelector('.ico').textContent = open ? '+' : '+';
+    });
+  });
+
+  /* ---- 展开更多留言 ---- */
+  var moreBtn = document.getElementById('moreComments');
+  var expanded = false;
+  moreBtn.addEventListener('click', function(){
+    expanded = !expanded;
+    Array.prototype.slice.call(document.querySelectorAll('.comment.extra')).forEach(function(c){
+      c.classList.toggle('hidden', !expanded);
+    });
+    moreBtn.textContent = expanded ? '收起留言' : '展开更多留言';
+    if(expanded){ toast('已展开更多留言'); }
+  });
+
+  /* ---- 弹窗（投稿 / 反馈） ---- */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalName = document.getElementById('modalName');
+  var modalText = document.getElementById('modalText');
+  var modalMode = 'submit';
+
+  function openModal(mode){
+    modalMode = mode;
+    if(mode === 'report'){
+      modalTitle.textContent = '内容反馈';
+      modalDesc.textContent = '如果发现内容有误或想提出建议，请告诉我们。';
+      modalName.placeholder = '你的称呼（选填）';
+      modalText.placeholder = '请描述你遇到的问题或建议……';
+    } else {
+      modalTitle.textContent = '投稿你的父女故事';
+      modalDesc.textContent = '写下你和女儿相处的一个瞬间，我们会挑选后在此展示。';
+      modalName.placeholder = '你的称呼（选填）';
+      modalText.placeholder = '例如：今天送女儿上学，她突然说……';
+    }
+    modal.classList.add('show');
+    modalName.value = '';
+    modalText.value = '';
+    setTimeout(function(){ modalName.focus(); }, 60);
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submit'); });
+  document.getElementById('ctaSubmit').addEventListener('click', function(){ openModal('submit'); });
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal('report'); });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal){ closeModal(); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')){ closeModal(); } });
+
+  document.getElementById('modalSend').addEventListener('click', function(){
+    var text = modalText.value.trim();
+    if(text.length < 5){
+      toast('请至少写 5 个字');
+      modalText.focus();
+      return;
+    }
+    closeModal();
+    toast(modalMode === 'report' ? '感谢反馈，我们已收到' : '投稿已提交，感谢分享');
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "爸爸与女儿",
+  "alternateName": "爸爸与女儿的陪伴成长记录",
+  "url": "https://www.example.com/baba-yu-nver/",
+  "description": "爸爸与女儿专注父女亲子关系，分享陪伴成长、沟通教育、周末出游与成长记录的真实经验。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "爸爸与女儿",
+    "description": "记录爸爸与女儿之间的陪伴日常与成长故事的内容社区。"
+  },
+  "about": [
+    { "@type": "Thing", "name": "爸爸与女儿" },
+    { "@type": "Thing", "name": "父女亲子关系" },
+    { "@type": "Thing", "name": "陪伴成长" }
+  ]
+}
+</script>
+
+</body>
+  </html>
